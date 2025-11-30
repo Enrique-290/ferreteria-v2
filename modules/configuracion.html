@@ -1,0 +1,94 @@
+<section class="configuracion">
+  <h2 class="module-title">Configuración</h2>
+  <p class="module-subtitle">
+    Configura los datos generales del negocio, el tema de colores y el logotipo.
+  </p>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Datos del negocio</div>
+      <form id="cfgForm">
+        <div class="form-row">
+          <div style="flex:2;">
+            <label>Nombre del negocio</label>
+            <input id="cfgNombre" class="input" />
+          </div>
+          <div style="flex:1;">
+            <label>RFC</label>
+            <input id="cfgRfc" class="input" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:2;">
+            <label>Dirección</label>
+            <input id="cfgDireccion" class="input" />
+          </div>
+          <div style="flex:1;">
+            <label>Teléfono</label>
+            <input id="cfgTelefono" class="input" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Correo</label>
+            <input id="cfgCorreo" class="input" />
+          </div>
+          <div style="flex:1;">
+            <label>Horario</label>
+            <input id="cfgHorario" class="input" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>IVA por defecto (%)</label>
+            <input id="cfgIva" class="input" type="number" />
+          </div>
+          <div style="flex:1;">
+            <label>Mensaje en ticket</label>
+            <input id="cfgMensajeTicket" class="input" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Logotipo (imagen)</label>
+            <input id="cfgLogo" class="input" type="file" accept="image/*" />
+          </div>
+        </div>
+
+        <div class="card-subtitle" style="margin-top:0.5rem;">Tema de colores</div>
+        <div class="form-row">
+          <div>
+            <label>Color principal (botones)</label>
+            <input id="cfgColorPrimary" class="input" type="color" />
+          </div>
+          <div>
+            <label>Color menú lateral</label>
+            <input id="cfgColorSidebar" class="input" type="color" />
+          </div>
+          <div>
+            <label>Color fondo general</label>
+            <input id="cfgColorBg" class="input" type="color" />
+          </div>
+        </div>
+
+        <div class="form-row" style="margin-top:0.5rem;">
+          <button type="submit" class="btn btn-primary">💾 Guardar configuración</button>
+        </div>
+      </form>
+      <p class="muted">Los cambios se guardan en este dispositivo y se aplican a toda la app.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Vista previa</div>
+      <div id="cfgPreviewNombre" style="font-weight:600;">Ferretería Local</div>
+      <div id="cfgPreviewDatos" class="muted" style="margin-bottom:0.5rem;"></div>
+      <div>
+        <div class="muted">Vista previa de ticket:</div>
+        <div class="ticket" id="cfgPreviewTicket" style="border:1px dashed #9ca3af; padding:4px; margin-top:0.25rem;">
+          <strong>Ticket 58mm</strong><br/>
+          Aquí se aplicarán los datos y colores configurados.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

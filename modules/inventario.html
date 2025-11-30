@@ -1,0 +1,79 @@
+<section class="inventario">
+  <h2 class="module-title">Inventario</h2>
+  <p class="module-subtitle">
+    Alta de productos con imagen, stock y categorías personalizables.
+  </p>
+
+  <div class="grid-2">
+    <!-- Formulario producto -->
+    <div class="card">
+      <div class="card-title">Producto</div>
+      <form id="invForm">
+        <input type="hidden" id="invId" />
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>SKU</label>
+            <input id="invSku" class="input" required />
+          </div>
+          <div style="flex:2;">
+            <label>Nombre</label>
+            <input id="invNombre" class="input" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Categoría</label>
+            <select id="invCategoria" class="select"></select>
+          </div>
+          <div style="flex:1;">
+            <label>Nueva categoría</label>
+            <input id="invNuevaCat" class="input" placeholder="Ej. Pinturas" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Precio venta</label>
+            <input id="invPrecio" class="input" type="number" step="0.01" required />
+          </div>
+          <div style="flex:1;">
+            <label>Costo</label>
+            <input id="invCosto" class="input" type="number" step="0.01" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Stock</label>
+            <input id="invStock" class="input" type="number" />
+          </div>
+          <div style="flex:1;">
+            <label>Stock mínimo</label>
+            <input id="invStockMin" class="input" type="number" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div style="flex:1;">
+            <label>Imagen</label>
+            <input id="invImagen" class="input" type="file" accept="image/*" />
+          </div>
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn btn-primary">💾 Guardar</button>
+          <button type="button" id="invLimpiar" class="btn btn-outline">🧹 Limpiar</button>
+        </div>
+      </form>
+      <p class="muted">Las imágenes se guardan localmente (base64) en este dispositivo.</p>
+    </div>
+
+    <!-- Búsqueda y catálogo -->
+    <div class="card">
+      <div class="card-title">Catálogo</div>
+      <div class="form-row">
+        <div style="flex:2;">
+          <label>Buscar</label>
+          <input id="invBusqueda" class="input" placeholder="SKU, nombre, categoría..." />
+        </div>
+      </div>
+      <div id="invCatalogo" class="catalog-grid"></div>
+    </div>
+  </div>
+</section>

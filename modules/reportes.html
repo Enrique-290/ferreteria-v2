@@ -1,0 +1,71 @@
+<section class="reportes">
+  <h2 class="module-title">Reportes</h2>
+  <p class="module-subtitle">
+    Reportes detallados por fecha, producto y cliente. Exporta a Excel (CSV) o imprime/guarda como PDF.
+  </p>
+
+  <div class="card">
+    <div class="card-title">Filtros de reporte</div>
+    <div class="form-row">
+      <div>
+        <label>Desde</label>
+        <input id="repDesde" type="date" class="input" />
+      </div>
+      <div>
+        <label>Hasta</label>
+        <input id="repHasta" type="date" class="input" />
+      </div>
+      <div>
+        <label>Cliente (texto)</label>
+        <input id="repCliente" class="input" placeholder="Nombre cliente..." />
+      </div>
+      <div>
+        <label>Producto (texto)</label>
+        <input id="repProducto" class="input" placeholder="Nombre o SKU..." />
+      </div>
+      <div>
+        <label>Forma de pago</label>
+        <select id="repForma" class="select">
+          <option value="">Todas</option>
+          <option>Efectivo</option>
+          <option>Tarjeta</option>
+          <option>Transferencia</option>
+        </select>
+      </div>
+      <div style="align-self:flex-end;">
+        <button id="repAplicar" class="btn btn-primary">Aplicar filtros</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:0.75rem;">
+    <div class="card">
+      <div class="card-title">Resumen</div>
+      <ul class="report-list" id="repResumen"></ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Exportar / imprimir</div>
+      <div class="form-row">
+        <button id="repExportCsv" class="btn btn-primary">⬇️ Exportar CSV</button>
+        <button id="repImprimir" class="btn btn-outline">🖨️ Vista para imprimir</button>
+      </div>
+      <p class="muted">El CSV lo puedes abrir en Excel. La vista para imprimir se puede guardar como PDF.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:0.75rem;">
+    <div class="card-title">Detalle por producto</div>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>SKU</th>
+          <th>Producto</th>
+          <th>Unidades</th>
+          <th>Total vendido</th>
+        </tr>
+      </thead>
+      <tbody id="repTablaProductos"></tbody>
+    </table>
+  </div>
+</section>

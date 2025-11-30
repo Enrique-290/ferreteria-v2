@@ -1,0 +1,131 @@
+.dashboard .module-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.dashboard .module-subtitle {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+/* KPIs */
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.kpi-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+/* Gráficas fake */
+.chart-card {
+  min-height: 240px;
+}
+
+.fake-chart {
+  margin-top: 0.6rem;
+}
+
+/* Barras */
+.fake-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  height: 150px;
+  padding: 0.4rem 0.2rem 0;
+}
+
+.fake-bar-chart .bar {
+  flex: 1;
+  background: linear-gradient(180deg, var(--color-primary), #fed7aa);
+  border-radius: 0.4rem 0.4rem 0.2rem 0.2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.fake-bar-chart .bar span {
+  position: absolute;
+  bottom: 0.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.65rem;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Donut */
+.fake-donut {
+  margin-top: 0.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fake-donut-inner {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background:
+    conic-gradient(
+      #10b981 0 120deg,
+      #3b82f6 120deg 240deg,
+      #f97316 240deg 360deg
+    );
+  position: relative;
+}
+
+.fake-donut-inner::after {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+.fake-donut-inner span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Leyenda */
+.legend {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  font-size: 0.75rem;
+}
+
+.legend-box {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 0.3rem;
+}
+
+.legend-efectivo {
+  background: #10b981;
+}
+.legend-tarjeta {
+  background: #3b82f6;
+}
+.legend-transfer {
+  background: #f97316;
+}

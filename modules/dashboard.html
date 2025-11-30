@@ -1,0 +1,49 @@
+<section class="dashboard">
+  <h2 class="module-title">Dashboard general</h2>
+  <p class="module-subtitle">
+    Resumen rápido de ventas y productos (basado en los datos locales).
+  </p>
+
+  <div class="grid-3 dashboard-cards">
+    <div class="card kpi-card">
+      <div class="card-title">Ventas de hoy</div>
+      <div class="kpi-value" id="dashVentasHoy">$ 0.00</div>
+      <div class="kpi-label" id="dashTicketsHoy">0 tickets</div>
+    </div>
+    <div class="card kpi-card">
+      <div class="card-title">Productos en catálogo</div>
+      <div class="kpi-value" id="dashProductosTotal">0</div>
+      <div class="kpi-label" id="dashStockBajo">0 con stock bajo</div>
+    </div>
+    <div class="card kpi-card">
+      <div class="card-title">Clientes registrados</div>
+      <div class="kpi-value" id="dashClientesTotal">0</div>
+      <div class="kpi-label">Incluye clientes frecuentes</div>
+    </div>
+  </div>
+
+  <div class="grid-2 dashboard-charts">
+    <div class="card chart-card">
+      <div class="card-title">Ventas por día (últimos 7 días)</div>
+      <div class="card-subtitle">Importe total por fecha</div>
+      <div class="fake-chart fake-bar-chart" id="dashChartPorDia">
+        <!-- Barras generadas por JS -->
+      </div>
+    </div>
+
+    <div class="card chart-card">
+      <div class="card-title">Métodos de pago</div>
+      <div class="card-subtitle">Distribución de tickets</div>
+      <div class="fake-chart fake-donut">
+        <div class="fake-donut-inner" id="dashDonutMetodo">
+          <span id="dashMetodoPrincipal">Sin datos</span>
+        </div>
+      </div>
+      <ul class="legend">
+        <li><span class="legend-box legend-efectivo"></span>Efectivo</li>
+        <li><span class="legend-box legend-tarjeta"></span>Tarjeta</li>
+        <li><span class="legend-box legend-transfer"></span>Transferencia</li>
+      </ul>
+    </div>
+  </div>
+</section>

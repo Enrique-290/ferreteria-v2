@@ -1,0 +1,71 @@
+<section class="ventas">
+  <h2 class="module-title">Punto de venta</h2>
+  <p class="module-subtitle">
+    Catálogo con imágenes, carrito y ticket de 58mm.
+  </p>
+
+  <div class="grid-2">
+    <!-- Catálogo -->
+    <div class="card">
+      <div class="card-title">Catálogo de productos</div>
+      <div class="form-row">
+        <div style="flex:2;">
+          <label>Buscar</label>
+          <input id="ventasBusqueda" class="input" placeholder="SKU, nombre, categoría..." />
+        </div>
+        <div style="flex:1;">
+          <label>Categoría</label>
+          <select id="ventasCategoria" class="select">
+            <option value="">Todas</option>
+          </select>
+        </div>
+      </div>
+      <div id="ventasCatalogo" class="catalog-grid"></div>
+      <p class="muted">* Los productos se cargan desde el módulo de Inventario.</p>
+    </div>
+
+    <!-- Carrito -->
+    <div class="card">
+      <div class="card-title">Carrito de venta</div>
+      <div class="form-row">
+        <div style="flex:1;">
+          <label>Cliente</label>
+          <select id="ventasCliente" class="select"></select>
+        </div>
+        <div style="flex:1;">
+          <label>Forma de pago</label>
+          <select id="ventasFormaPago" class="select">
+            <option>Efectivo</option>
+            <option>Tarjeta</option>
+            <option>Transferencia</option>
+          </select>
+        </div>
+      </div>
+
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cant.</th>
+            <th>Precio</th>
+            <th class="text-right">Imp.</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="ventasCarritoBody"></tbody>
+      </table>
+
+      <div class="venta-totales">
+        <div><span class="label">Subtotal:</span> <span id="ventasSubtotal">$ 0.00</span></div>
+        <div><span class="label">IVA:</span> <span id="ventasIva">$ 0.00</span></div>
+        <div><span class="label">Total:</span> <span id="ventasTotal">$ 0.00</span></div>
+      </div>
+
+      <div class="venta-acciones">
+        <button id="ventasVender" class="btn btn-primary">💳 Vender e imprimir ticket</button>
+        <button id="ventasCancelar" class="btn btn-outline">❌ Cancelar</button>
+      </div>
+      <p class="muted">El ticket se imprime en formato 58mm usando la impresora configurada en tu navegador.</p>
+    </div>
+  </div>
+</section>

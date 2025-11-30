@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>TPV Ferretería - v1 Local</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <span class="sidebar-logo" id="sidebarLogoFallback">🛠️</span>
+        <img id="sidebarLogoImg" class="sidebar-logo-img" alt="Logo" style="display:none;" />
+        <span class="sidebar-title" id="sidebarTitle">TPV Ferretería</span>
+      </div>
+      <button id="sidebarToggle" class="sidebar-toggle" title="Plegar menú">
+        ☰
+      </button>
+
+      <nav class="sidebar-menu">
+        <button class="menu-item active" data-module="dashboard">📊 Dashboard</button>
+        <button class="menu-item" data-module="ventas">🧾 Ventas</button>
+        <button class="menu-item" data-module="inventario">📦 Inventario</button>
+        <button class="menu-item" data-module="compras">🛒 Compras</button>
+        <button class="menu-item" data-module="clientes">👥 Clientes</button>
+        <button class="menu-item" data-module="historial">📂 Historial</button>
+        <button class="menu-item" data-module="reportes">📈 Reportes</button>
+        <button class="menu-item" data-module="configuracion">⚙️ Configuración</button>
+      </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <div class="main-layout">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="topbarTitle">TPV Ferretería</h1>
+          <span class="topbar-subtitle" id="topbarModuleName">Dashboard</span>
+        </div>
+        <div class="topbar-right">
+          <span class="topbar-user" id="topbarBusinessShort">Ferretería local</span>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <!-- Aquí se cargan los módulos -->
+      </main>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

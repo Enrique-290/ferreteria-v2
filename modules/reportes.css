@@ -1,0 +1,16 @@
+.reportes .module-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.reportes .module-subtitle {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.report-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1rem;
+  font-size: 0.8rem;
+}

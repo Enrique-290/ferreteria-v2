@@ -1,0 +1,10 @@
+.configuracion .module-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.configuracion .module-subtitle {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}

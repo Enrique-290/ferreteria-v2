@@ -1,0 +1,58 @@
+<section class="historial">
+  <h2 class="module-title">Historial de ventas</h2>
+  <p class="module-subtitle">
+    Consulta las ventas realizadas, filtra y reimprime tickets.
+  </p>
+
+  <div class="card">
+    <div class="card-title">Filtros</div>
+    <div class="form-row">
+      <div>
+        <label>Desde</label>
+        <input id="hisDesde" type="date" class="input" />
+      </div>
+      <div>
+        <label>Hasta</label>
+        <input id="hisHasta" type="date" class="input" />
+      </div>
+      <div>
+        <label>Forma de pago</label>
+        <select id="hisForma" class="select">
+          <option value="">Todas</option>
+          <option>Efectivo</option>
+          <option>Tarjeta</option>
+          <option>Transferencia</option>
+        </select>
+      </div>
+      <div>
+        <label>Cliente (texto)</label>
+        <input id="hisCliente" class="input" placeholder="Nombre cliente..." />
+      </div>
+      <div style="align-self:flex-end;">
+        <button id="hisFiltrar" class="btn btn-primary">Filtrar</button>
+        <button id="hisLimpiar" class="btn btn-outline">Limpiar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:0.75rem;">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Folio</th>
+          <th>Fecha</th>
+          <th>Cliente</th>
+          <th>Forma de pago</th>
+          <th>Total</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="hisTabla"></tbody>
+    </table>
+  </div>
+
+  <div class="card" style="margin-top:0.75rem;">
+    <div class="card-title">Detalle de venta</div>
+    <div id="hisDetalle" class="muted">Selecciona una venta para ver su detalle.</div>
+  </div>
+</section>
